@@ -4,7 +4,7 @@ A small, automated ETL (Extract, Transform, Load) pipeline that pulls hourly wea
 
 Live dashboard: https://datastudio.google.com/s/hoP0mlgWLNA
 
-Tools: Python (pandas), SQL (SQLite), Git and GitHub, GitHub Actions, Google Sheets, Data Studio (Data Studio)
+Tools: Python (pandas), SQL (SQLite), Git and GitHub, GitHub Actions, Google Sheets, Data Studio
 
 ---
 
@@ -15,12 +15,12 @@ I built this project to learn, and to show, the core of the responsibilities of 
 ## How it works
 
 Flowchart
-    -Extract weather and air quality JSON data from Open-Metoe APIs
-    -Tranform and clean data
+    -Extract weather and air quality JSON data from Open-Meteo APIs
+    -Transform and clean data
     -Load the transformed data into SQLite
     -Saved Summary CSV to GitHub 
     -Created Google Sheet which imports the CSV
-    -Data Studio dashboard uses Google Sheet as it's source and displays the data
+    -Data Studio dashboard uses Google Sheet as its source and displays the data
 
 The whole pipeline is one Python file, `pipeline.py`, with three stages. GitHub Actions runs it every morning automatically.
 
