@@ -1,8 +1,4 @@
 date,city,temp_avg_f,temp_max_f,temp_min_f,precip_in,wind_max_mph,aqi_avg,aqi_max,pm25_avg,aqi_category
-2026-09-26,Chicago,57.8,64.1,52.9,0.0,9.2,37.4,44,5.7,Good
-2026-09-26,Denver,66.8,84.5,49.9,0.0,7.9,47.2,53,6.9,Moderate
-2026-09-26,Los Angeles,76.0,92.5,64.3,0.0,8.9,81.1,82,25.2,Moderate
-2026-09-26,St. Louis,63.0,67.2,58.2,0.0,5.3,46.0,60,6.3,Moderate
 2026-09-27,Chicago,59.1,68.6,51.8,0.0,8.8,42.9,48,8.2,Good
 2026-09-27,Denver,69.7,85.0,54.4,0.0,12.4,42.4,50,6.9,Good
 2026-09-27,Los Angeles,76.4,90.4,68.9,0.0,10.1,76.0,81,21.0,Moderate
@@ -367,3 +363,7 @@ date,city,temp_avg_f,temp_max_f,temp_min_f,precip_in,wind_max_mph,aqi_avg,aqi_ma
 2026-12-26,Denver,36.5,45.8,25.5,0.0,12.0,51.9,53,9.9,Moderate
 2026-12-26,Los Angeles,57.3,73.0,45.2,0.0,7.5,70.9,76,19.4,Moderate
 2026-12-26,St. Louis,42.5,52.4,35.3,0.0,7.7,40.7,50,8.0,Good
+2026-12-27,Chicago,36.9,42.8,31.3,0.0,8.9,81.3,86,14.9,Moderate
+2026-12-27,Denver,36.8,55.5,24.0,0.0,14.3,51.3,52,10.4,Moderate
+2026-12-27,Los Angeles,58.8,74.4,45.9,0.0,8.9,68.8,71,16.4,Moderate
+2026-12-27,St. Louis,40.4,50.2,32.0,0.0,11.4,52.0,55,9.6,Moderate
